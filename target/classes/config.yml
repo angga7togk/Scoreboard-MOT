@@ -1,0 +1,17 @@
+scoreboard:
+  title: "§l§e7Togk§bSMP§f:§gRe"
+  lines:
+    - "§7     %time_date% ⫶ %time_time% WIB"
+    - "§r"
+    - "§l§a◄ Profile ►"
+    - "§7§l| §rHi §r⫶ §e%player%"
+    - "§7§l| §rMoney §r⫶ §a%money_format%"
+    - "§7§l| §rRank §r⫶ §b%luckperms_prefix%"
+    - "§7§l| §rVote §r⫶ §c%votes%"
+    - "§2"
+    - "§l§a◄ Server ►"
+    - "§7§l| §rPlayers §r⫶ §7%server_online%/%server_max_players%"
+    - "§7§l| §rPing §r⫶ §c%player_ping_2%"
+    - "§7§l| §rT/S §r⫶ §a%server_tps_2%"
+    - "§3"
+    - " §bmc.7togk.id §r⫶ §7Season 17"

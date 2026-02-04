@@ -1,0 +1,23 @@
+name: Scoreboard-MOT
+version: 1.0.0
+main: com.angga7togk.scoreboard.Loader
+api: 1.0.0
+author: angga7togk
+
+commands:
+  scoreboard:
+    description: Hide or show the scoreboard
+    usage: "/scoreboard <show|hide|reload>"
+    alias:
+      - sb
+      - sh
+      - scorehud
+    permission: scoreboard.use
+
+permissions:
+  scoreboard.use:
+    description: Allows the player to use the scoreboard command
+    default: true
+  scoreboard.reload:
+    description: Allows the player to reload the scoreboard configuration
+    default: op
